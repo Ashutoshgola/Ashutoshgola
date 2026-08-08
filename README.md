@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Ashutosh Gola, a final-year Computer Science student and Full Stack Developer specializing in building scalable backend systems and real-time applications. I have proven expertise in Java, Node.js, and React.js , alongside hands-on experience in DevOps using Docker, Nginx, and AWS. Dedicated to optimizing system performance and delivering high-quality, production-ready features.<br>Backend & Core Languages: Java, Python, JavaScript, TypeScript, C Frameworks: Node.js, Express.js, FastAPI, React.js, Next.js, Socket.IO Databases: PostgreSQL, MongoDB, MySQL Cloud & DevOps: AWS, Docker, GitHub Actions, GitLab CI/CD, Nginx
+Hi, I'm Ashutosh Gola, Computer Science graduate student and Full Stack Developer specializing in building scalable backend systems and real-time applications. I have proven expertise in Java, Node.js, and React.js , alongside hands-on experience in DevOps using Docker, Nginx, and AWS. Dedicated to optimizing system performance and delivering high-quality, production-ready features.<br>Backend & Core Languages: Java, Python, JavaScript, TypeScript, C Frameworks: Node.js, Express.js, FastAPI, React.js, Next.js, Socket.IO Databases: PostgreSQL, MongoDB, MySQL Cloud & DevOps: AWS, Docker, GitHub Actions, GitLab CI/CD, Nginx
 
 
 ## 🌐 Socials:
